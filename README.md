@@ -91,19 +91,6 @@ Earlier shopping/web-development experiment. The current README does not documen
 
 [Repository](https://github.com/jrampey/Shop-With-Purpose)
 
-### Family Home Page
-
-Previously documented child-first dashboard for daily activities, family calendars, independent learning, and Bible recaps.
-
-- Previously documented technology: static web app, JavaScript, GitHub Pages, GitHub Actions.
-- **Status:** Repository not present in the current accessible inventory; current availability and development status unverified.
-
-### MiSTer Maintenance
-
-Previously documented standalone collection of MiSTer and MiSTer Pi maintenance utilities, separate from MiSTer Audit.
-
-- **Status:** Repository not present in the current accessible inventory; current availability and development status unverified.
-
 ## About this portfolio
 
 This repository is an index, not a replacement for individual project documentation. Status reflects the accessible repository inventory and available README files at the review date. Private projects are summarized at a high level; internal configuration, credentials, network addresses, and personal records are intentionally excluded. Private links require authorized access.
