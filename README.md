@@ -1,82 +1,111 @@
-# Joseph Rampey — Projects
+# Joseph Rampey — Project Portfolio
 
-A central index of my current GitHub repositories, software projects, home infrastructure, and experiments. Each substantial project keeps its own source code, issues, releases, and detailed documentation in its own repository; this repository is the lightweight directory and landing page.
+A central directory of my software projects, home technology, and experiments. Each project maintains its own source code and detailed documentation.
 
-## Active Projects
+_Last reviewed: December 12, 2026._
 
-### [MiSTer Audit](https://github.com/jrampey/MiSTer-Audit)
+## Project directory
 
-Audit, identify, organize, and safely clean up a MiSTer FPGA ROM library using No-Intro hashes and MiSTer-aware metadata.
+| Project | Focus | Status | Visibility |
+| --- | --- | --- | --- |
+| [MiSTer Audit](https://github.com/jrampey/MiSTer-Audit) | FPGA ROM library management | Active — v1.4 | Public |
+| [Picross Mobile](https://github.com/jrampey/Picross_mobile) | Mobile nonogram game | In development; server package available | Private |
+| [Cheer Assistant](https://github.com/jrampey/cheerassistant) | Sports season dashboard | Early development | Private |
+| [RampeyServer](https://github.com/jrampey/RampeyServer) | Home infrastructure | Active | Private |
+| [Telos](https://github.com/jrampey/Telos) | Structured personal context | Active | Public |
+| [Zaparoo Core](https://github.com/jrampey/zaparoo-core) | Physical-media game launching | Upstream development repository | Public |
+| [Shop With Purpose](https://github.com/jrampey/Shop-With-Purpose) | Shopping/web experiment | Historical | Public |
+| [main](https://github.com/jrampey/main) | Project portfolio | Active | Public |
 
-**Status:** Active  
-**Current release:** v1.4  
-**Platform:** MiSTer FPGA / Bash / Python / GitHub Actions
+## Gaming and entertainment
 
-Highlights include Fast Audit and Full Verification, No-Intro SHA-1 identification, configurable audit policy, regional completion reporting, duplicate detection, save pairing, collision-safe rename planning, integrity safeguards, library-intelligence reports, and Update All integration.
+### MiSTer Audit
+
+Audit, identify, organize, and safely clean up MiSTer FPGA ROM libraries using No-Intro hashes and MiSTer-aware metadata.
+
+- Fast Audit and Full Verification modes, configurable regional completion policies, duplicate detection, save pairing, and canonical naming.
+- Read-only auditing followed by guarded Preview / Apply / Rollback workflows with integrity checks.
+- MiSTer Update All integration and library intelligence reports.
+- **Technology:** MiSTer FPGA, Bash, Python, GitHub Actions.
+- **Documented release:** v1.4.
 
 [Repository](https://github.com/jrampey/MiSTer-Audit) · [Releases](https://github.com/jrampey/MiSTer-Audit/releases) · [Issues](https://github.com/jrampey/MiSTer-Audit/issues)
 
-### [RAMPEYSERVER](https://github.com/jrampey/RampeyServer)
+### Picross Mobile
 
-Documentation and configuration for the Windows 11 home server and network environment, including Docker services, Pi-hole, qBittorrent, Threadfin, Jellyfin, SMB storage, Tailscale, SSH administration, and MiSTerPi backups.
+A touch-first nonogram game designed for mobile screens, with offline play and optional self-hosted profile synchronization.
 
-**Status:** Active  
-**Visibility:** Private  
-**Platform:** Windows 11 / PowerShell / Docker / SMB / Tailscale
+- Classic and multicolor Extreme puzzles, size and difficulty filters, completion tracking, Daily mode, timers, and marking tools.
+- Browser-local saves and optional server-backed profiles and imported puzzles.
+- Installable progressive web app with a packaged Docker deployment; original SwiftUI prototype retained.
+- **Technology:** JavaScript, Node.js, SQLite, Caddy, Docker Compose, SwiftUI prototype.
 
-[Repository](https://github.com/jrampey/RampeyServer)
+[Private repository](https://github.com/jrampey/Picross_mobile) · [Server package](https://github.com/jrampey/Picross_mobile/releases/tag/server-package-1)
 
-### [Family Home Page](https://github.com/jrampey/Family-Home-Page)
+### Zaparoo Core
 
-A child-first family dashboard for understanding the day, upcoming family events, and independent learning, with lightweight profiles, Apple Calendar integration, and age-aware daily Bible recaps.
+Repository for the upstream Zaparoo Core project, which enables physical-media and token-driven game launching across supported platforms. Listed as an upstream project rather than an original creation.
 
-**Status:** Active  
-**Platform:** Static web app / GitHub Pages / JavaScript / GitHub Actions
+[Repository](https://github.com/jrampey/zaparoo-core) · [Upstream project](https://zaparoo.org/)
 
-[Repository](https://github.com/jrampey/Family-Home-Page)
+## Home and family technology
 
-### [MiSTer Maintenance](https://github.com/jrampey/MiSTer-Maintenance)
+### RampeyServer
 
-A separate home for MiSTer / MiSTer Pi maintenance utilities and supporting tools, kept independent from MiSTer Audit so maintenance functionality can evolve without expanding the auditor's scope.
+Documentation and configuration for a Windows-based home server and network environment.
 
-**Status:** Active / early development  
-**Platform:** MiSTer FPGA / MiSTer Pi
+- Self-hosted media, DNS filtering, storage, backups, and remote administration.
+- Service configuration and infrastructure documentation.
+- **Technology:** Windows 11, PowerShell, Docker, Jellyfin, Pi-hole, SMB, Tailscale.
 
-[Repository](https://github.com/jrampey/MiSTer-Maintenance)
+[Private repository](https://github.com/jrampey/RampeyServer)
 
-### [Zaparoo Core](https://github.com/jrampey/zaparoo-core)
+### Cheer Assistant
 
-Development repository for Zaparoo Core, the software that powers Zaparoo's physical-media and token-driven game launching experience.
+A self-hosted cheerleading season dashboard for tracking competitions and reviewing public-source updates.
 
-**Status:** Current repository  
-**Platform:** Zaparoo
+- Event schedules, scores, placements, and opponent information.
+- Periodic source-change monitoring with human review rather than automatic score attribution.
+- Persistent season data and container-based deployment.
+- **Technology:** Web dashboard, JSON, Docker Compose.
+- **Status:** Deployment instructions available; target-server runtime not yet verified in repository documentation.
 
-[Repository](https://github.com/jrampey/zaparoo-core)
+[Private repository](https://github.com/jrampey/cheerassistant)
 
-## Earlier Projects & Experiments
+## Personal knowledge and productivity
 
-### [Shop With Purpose](https://github.com/jrampey/Shop-With-Purpose)
+### Telos
 
-A shopping/web-development project retained as an earlier project and experiment.
+A personal application of Daniel Miessler's open-source Telos framework for structured context, mission, goals, challenges, and strategies. Intended to support continuity across personal planning and AI-assisted workflows.
 
-**Status:** Historical / experiment
+- Markdown-based context documentation.
+- **Technology:** Markdown, Git.
+
+[Repository](https://github.com/jrampey/Telos) · [Upstream framework](https://github.com/danielmiessler/Telos)
+
+## Earlier projects and experiments
+
+### Shop With Purpose
+
+Earlier shopping/web-development experiment. The current README does not document implementation details.
 
 [Repository](https://github.com/jrampey/Shop-With-Purpose)
 
-## Repository Directory
+### Family Home Page
 
-| Repository | Purpose | Status | Visibility |
-| --- | --- | --- | --- |
-| [MiSTer-Audit](https://github.com/jrampey/MiSTer-Audit) | MiSTer FPGA ROM-library auditing, organization, and safe cleanup | Active — v1.4 | Public |
-| [RampeyServer](https://github.com/jrampey/RampeyServer) | Home server, network, services, storage, and backup documentation/configuration | Active | Private |
-| [Family-Home-Page](https://github.com/jrampey/Family-Home-Page) | Child-first family dashboard, calendar, and Bible learning | Active | Public |
-| [MiSTer-Maintenance](https://github.com/jrampey/MiSTer-Maintenance) | MiSTer / MiSTer Pi maintenance utilities | Active / early development | Public |
-| [zaparoo-core](https://github.com/jrampey/zaparoo-core) | Zaparoo Core development repository | Current | Public |
-| [Shop-With-Purpose](https://github.com/jrampey/Shop-With-Purpose) | Shopping/web-development experiment | Historical | Public |
-| [main](https://github.com/jrampey/main) | Master repository directory and project landing page | Active | Public |
+Previously documented child-first dashboard for daily activities, family calendars, independent learning, and Bible recaps.
 
-## About This Repository
+- Previously documented technology: static web app, JavaScript, GitHub Pages, GitHub Actions.
+- **Status:** Repository not present in the current accessible inventory; current availability and development status unverified.
 
-`main` is intentionally an index rather than the source of truth for every project. New standalone projects should generally live in their own repositories and be added here with a short description and links. This keeps releases, issues, documentation, and development history attached to the project they belong to while providing one place to see everything at a glance.
+### MiSTer Maintenance
 
-The repository directory above reflects the repositories currently owned by this GitHub account. Private repositories are identified explicitly and their links are only accessible to authorized users.
+Previously documented standalone collection of MiSTer and MiSTer Pi maintenance utilities, separate from MiSTer Audit.
+
+- **Status:** Repository not present in the current accessible inventory; current availability and development status unverified.
+
+## About this portfolio
+
+This repository is an index, not a replacement for individual project documentation. Status reflects the accessible repository inventory and available README files at the review date. Private projects are summarized at a high level; internal configuration, credentials, network addresses, and personal records are intentionally excluded. Private links require authorized access.
+
+New standalone projects should be added here with their purpose, capabilities, technology, status, and repository link.
